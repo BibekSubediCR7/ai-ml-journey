@@ -18,6 +18,8 @@ I'm **Bibek Subedi**, a BSc Mathematics & Statistics student working toward a ca
 
 This repository is my public learning record. Every topic I study ends up here as working code: concept notebooks, solved exercises and interview-style questions. It shows **what** I've learned and also **how** I learn: step by step, from the basics up.
 
+I've already worked through most of these topics at an intermediate level. Here I'm going through each one again **in depth**, and uploading the notebooks as I finish them.
+
 ## Tech Stack
 
 | Area | Tools |
@@ -39,18 +41,18 @@ This repository is my public learning record. Every topic I study ends up here a
 | # | Track | What it covers | Status |
 |:-:|-------|----------------|:------:|
 | 01 | **[Python](Python/)** | Data types, control flow, functions, OOP, file & exception handling, decorators, iterators, generators | 🟢 Completed |
-| 02 | **NumPy** | Arrays, broadcasting, vectorisation, linear algebra routines | ⚪ Upcoming |
-| 03 | **Pandas** | Data wrangling, cleaning, grouping, merging, time series | ⚪ Upcoming |
-| 04 | **Data Visualization** | Matplotlib, Seaborn, Plotly, storytelling with data | ⚪ Upcoming |
+| 02 | **NumPy** | Arrays, broadcasting, vectorisation, linear algebra routines | 🟢 Completed |
+| 03 | **Pandas** | Data wrangling, cleaning, grouping, merging, time series | 🟡 In progress |
+| 04 | **Data Visualization** | Matplotlib, Seaborn, Plotly, storytelling with data | 🟡 In progress |
 | 05 | **SQL** | Querying, joins, subqueries, window functions, analytics queries | ⚪ Upcoming |
-| 06 | **Statistics & Probability** | Descriptive stats, distributions, hypothesis testing, Bayes | ⚪ Upcoming |
-| 07 | **Mathematics for ML** | Linear algebra, calculus, optimisation | ⚪ Upcoming |
-| 08 | **EDA & Feature Engineering** | Exploratory analysis, missing values, encoding, scaling, outliers, pipelines | ⚪ Upcoming |
-| 09 | **Machine Learning** | Regression, classification, trees, ensembles, boosting, clustering, model evaluation | ⚪ Upcoming |
+| 06 | **Statistics & Probability** | Descriptive stats, distributions, hypothesis testing, Bayes | 🟡 In progress |
+| 07 | **Mathematics for ML** | Linear algebra, calculus, optimisation | 🟡 In progress |
+| 08 | **EDA & Feature Engineering** | Exploratory analysis, missing values, encoding, scaling, outliers, pipelines | 🟡 In progress |
+| 09 | **Machine Learning** | Regression, classification, trees, ensembles, boosting, clustering, model evaluation | 🟡 In progress |
 | 10 | **Deep Learning** | Neural networks, backpropagation, optimisers, CNNs, RNNs, LSTMs, Transformers | ⚪ Upcoming |
 | 11 | **Computer Vision** | Image processing, CNN architectures, transfer learning, detection | ⚪ Upcoming |
-| 12 | **NLP** | Text preprocessing, embeddings, sequence models, Transformers | ⚪ Upcoming |
-| 13 | **Generative AI & LLMs** | Prompting, fine-tuning, RAG, LLM applications | ⚪ Upcoming |
+| 12 | **NLP** | Text preprocessing, embeddings, sequence models, Transformers | 🟡 In progress |
+| 13 | **Generative AI & LLMs** | Prompting, fine-tuning, RAG, LLM applications | 🟡 In progress |
 | 14 | **Deployment & MLOps** | Web apps, APIs, Docker, experiment tracking, data versioning, CI/CD, cloud | ⚪ Upcoming |
 
 🟢 Completed · 🟡 In progress · ⚪ Upcoming
