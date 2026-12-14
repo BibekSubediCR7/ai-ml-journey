@@ -75,6 +75,7 @@ Extra_<Topic>.ipynb               ← side topics
 Machine Learning/
 ├── 01_Introduction_to_ML/
 └── 02_Linear_Regression/
+    ├── README.md                          ← explanation, formulas, results, interview questions
     ├── 01_Simple_Linear_Regression_Notes.pdf
     ├── 02_Simple_Linear_Regression_Sklearn.ipynb
     ├── 03_Simple_Linear_Regression_From_Scratch.ipynb
@@ -83,16 +84,20 @@ Machine Learning/
 
 > **Credit:** the `_Notes.pdf` lecture notes are by Nitish Singh ([CampusX](https://github.com/campusx-official)), from the Data Science Mentorship Program 2.0. The notebooks and solved tasks are my own work.
 
+Every topic folder has its own `README.md`: a short explanation of the topic, the key formulas, what my notebooks show, and interview questions.
+
 ## Running the Notebooks
+
+**In the browser:** every notebook starts with an [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/) button. Click it to run the notebook in Google Colab with nothing to install. Notebooks that need a dataset download it automatically.
+
+**Locally:**
 
 ```bash
 git clone https://github.com/BibekSubediCR7/ai-ml-journey.git
 cd ai-ml-journey
-pip install jupyter numpy pandas matplotlib seaborn scikit-learn
+pip install -r requirements.txt
 jupyter notebook
 ```
-
-Or open any notebook directly in [Google Colab](https://colab.research.google.com/).
 
 ## Connect
 

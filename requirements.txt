@@ -1,0 +1,8 @@
+# Core libraries used across the notebooks
+jupyter
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+plotly
