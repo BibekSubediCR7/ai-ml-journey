@@ -1,12 +1,12 @@
 <div align="center">
 
-# AI Engineering Journey
+# AI/ML Journey
 
 **From Python fundamentals to deep learning and MLOps: notes, notebooks and solved exercises, documented as I learn.**
 
-![Last commit](https://img.shields.io/github/last-commit/BibekSubediCR7/ai-engineering-journey?style=flat-square)
-![Repo size](https://img.shields.io/github/repo-size/BibekSubediCR7/ai-engineering-journey?style=flat-square)
-![License](https://img.shields.io/github/license/BibekSubediCR7/ai-engineering-journey?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/BibekSubediCR7/ai-ml-journey?style=flat-square)
+![Repo size](https://img.shields.io/github/repo-size/BibekSubediCR7/ai-ml-journey?style=flat-square)
+![License](https://img.shields.io/github/license/BibekSubediCR7/ai-ml-journey?style=flat-square)
 
 </div>
 
@@ -86,8 +86,8 @@ Machine Learning/
 ## Running the Notebooks
 
 ```bash
-git clone https://github.com/BibekSubediCR7/ai-engineering-journey.git
-cd ai-engineering-journey
+git clone https://github.com/BibekSubediCR7/ai-ml-journey.git
+cd ai-ml-journey
 pip install jupyter numpy pandas matplotlib seaborn scikit-learn
 jupyter notebook
 ```
