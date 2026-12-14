@@ -46,9 +46,9 @@ I've already worked through most of these topics at an intermediate level. Here 
 | 04 | **Data Visualization** | Matplotlib, Seaborn, Plotly, storytelling with data | 🟡 In progress |
 | 05 | **SQL** | Querying, joins, subqueries, window functions, analytics queries | ⚪ Upcoming |
 | 06 | **Statistics & Probability** | Descriptive stats, distributions, hypothesis testing, Bayes | 🟡 In progress |
-| 07 | **Mathematics for ML** | Linear algebra, calculus, optimisation | 🟡 In progress |
+| 07 | **[Mathematics for ML](Mathematics%20for%20ML/)** | Linear algebra, calculus, optimisation | 🟡 In progress |
 | 08 | **EDA & Feature Engineering** | Exploratory analysis, missing values, encoding, scaling, outliers, pipelines | 🟡 In progress |
-| 09 | **Machine Learning** | Regression, classification, trees, ensembles, boosting, clustering, model evaluation | 🟡 In progress |
+| 09 | **[Machine Learning](Machine%20Learning/)** | Regression, classification, trees, ensembles, boosting, clustering, model evaluation | 🟡 In progress |
 | 10 | **Deep Learning** | Neural networks, backpropagation, optimisers, CNNs, RNNs, LSTMs, Transformers | ⚪ Upcoming |
 | 11 | **Computer Vision** | Image processing, CNN architectures, transfer learning, detection | ⚪ Upcoming |
 | 12 | **NLP** | Text preprocessing, embeddings, sequence models, Transformers | 🟡 In progress |
@@ -64,6 +64,7 @@ Inside every track folder, files follow one naming pattern, so they read in orde
 ```
 Session_01_<Topic>.ipynb          ← concept notes and examples
 Session_01_Tasks.ipynb            ← exercises I solved
+Session_01_<Topic>_Notes.pdf      ← lecture notes for the session
 Interview_Questions_Week_1.ipynb  ← interview-style Q&A
 Extra_<Topic>.ipynb               ← side topics
 ```
