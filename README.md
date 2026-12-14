@@ -69,6 +69,18 @@ Interview_Questions_Week_1.ipynb  ← interview-style Q&A
 Extra_<Topic>.ipynb               ← side topics
 ```
 
+**Machine Learning** is organised by model: one numbered folder per algorithm, holding its lecture notes, notebooks and dataset, numbered in the order I studied them:
+
+```
+Machine Learning/
+├── 01_Introduction_to_ML/
+└── 02_Linear_Regression/
+    ├── 01_Simple_Linear_Regression_Notes.pdf
+    ├── 02_Simple_Linear_Regression_Sklearn.ipynb
+    ├── 03_Simple_Linear_Regression_From_Scratch.ipynb
+    └── ...
+```
+
 > **Credit:** the `_Notes.pdf` lecture notes are by Nitish Singh ([CampusX](https://github.com/campusx-official)), from the Data Science Mentorship Program 2.0. The notebooks and solved tasks are my own work.
 
 ## Running the Notebooks
