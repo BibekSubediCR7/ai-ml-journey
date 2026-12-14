@@ -45,7 +45,7 @@ I've already worked through most of these topics at an intermediate level. Here 
 | 03 | **Pandas** | Data wrangling, cleaning, grouping, merging, time series | 🟡 In progress |
 | 04 | **Data Visualization** | Matplotlib, Seaborn, Plotly, storytelling with data | 🟡 In progress |
 | 05 | **SQL** | Querying, joins, subqueries, window functions, analytics queries | ⚪ Upcoming |
-| 06 | **Statistics & Probability** | Descriptive stats, distributions, hypothesis testing, Bayes | 🟡 In progress |
+| 06 | **[Probability & Statistics for ML](Probability%20and%20Statistics%20for%20ML/)** | Descriptive stats, distributions, hypothesis testing, Bayes | 🟡 In progress |
 | 07 | **[Mathematics for ML](Mathematics%20for%20ML/)** | Linear algebra, calculus, optimisation | 🟡 In progress |
 | 08 | **EDA & Feature Engineering** | Exploratory analysis, missing values, encoding, scaling, outliers, pipelines | 🟡 In progress |
 | 09 | **[Machine Learning](Machine%20Learning/)** | Regression, classification, trees, ensembles, boosting, clustering, model evaluation | 🟡 In progress |
@@ -69,7 +69,7 @@ Interview_Questions_Week_1.ipynb  ← interview-style Q&A
 Extra_<Topic>.ipynb               ← side topics
 ```
 
-**Machine Learning** is organised by model: one numbered folder per algorithm, holding its lecture notes, notebooks and dataset, numbered in the order I studied them:
+**Machine Learning**, **Mathematics for ML** and **Probability & Statistics for ML** are organised by topic: one numbered folder per algorithm or topic, holding its lecture notes, notebooks and dataset, numbered in the order I studied them:
 
 ```
 Machine Learning/
