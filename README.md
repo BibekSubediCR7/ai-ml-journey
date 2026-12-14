@@ -69,6 +69,8 @@ Interview_Questions_Week_1.ipynb  ← interview-style Q&A
 Extra_<Topic>.ipynb               ← side topics
 ```
 
+> **Credit:** the `_Notes.pdf` lecture notes are by Nitish Singh ([CampusX](https://github.com/campusx-official)), from the Data Science Mentorship Program 2.0. The notebooks and solved tasks are my own work.
+
 ## Running the Notebooks
 
 ```bash
